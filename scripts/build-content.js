@@ -189,9 +189,11 @@ function applyAll(html, file) {
   const digits = String(site.phone || '').replace(/[^\d+]/g, '');
   if (site.phone) html = html.split(BASE.phoneDisplay).join(esc(site.phone)).split('tel:' + BASE.phoneDigits).join('tel:' + digits);
   if (site.email) html = html.split(BASE.email).join(esc(site.email));
-  for (const [net, label] of [['facebook', 'Facebook'], ['instagram', 'Instagram'], ['youtube', 'YouTube']]) {
-    if (site[net]) html = html.split('href="#" aria-label="' + label + '"').join('href="' + attr(site[net]) + '" target="_blank" rel="noopener" aria-label="' + label + '"');
-  }
+  // Social icons in the footer are rebuilt from the saved links (empty links are left out).
+  const social = [['facebook', 'Facebook', 'fa-facebook-f'], ['instagram', 'Instagram', 'fa-instagram'], ['youtube', 'YouTube', 'fa-youtube']]
+    .filter(([net]) => site[net])
+    .map(([net, label, ic]) => '<a href="' + attr(site[net]) + '" target="_blank" rel="noopener" aria-label="' + label + '"><i class="fab ' + ic + '"></i></a>').join('');
+  if (social) html = html.replace(/(<div class="footer-social">)[\s\S]*?(<\/div>)/g, (m, a, b) => a + social + b);
   return html;
 }
 

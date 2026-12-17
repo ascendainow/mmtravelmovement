@@ -27,7 +27,7 @@
       "file": "content/trips.json",
       "description": "Group trips on your Upcoming Trips page. Trips are grouped by year, in the order shown here.",
       "titleField": "title",
-      "subtitleFields": ["dates", "year"],
+      "subtitleFields": ["dates"],
       "imageField": "image",
       "viewUrl": "/trips#{id}",
       "fields": [

@@ -12,7 +12,7 @@
         {
           "key": "home.hero.headline",
           "label": "Main headline",
-          "type": "text",
+          "type": "longtext",
           "value": "One Destination\nat a Time"
         },
         {
@@ -30,7 +30,7 @@
         {
           "key": "home.meet.heading",
           "label": "Meet Melody heading",
-          "type": "text",
+          "type": "longtext",
           "value": "Travel Is More Than a Trip.\nIt's a Lifetime of *Memories.*"
         },
         {
@@ -65,7 +65,7 @@
         {
           "key": "about.story.heading",
           "label": "Her Story heading",
-          "type": "text",
+          "type": "longtext",
           "value": "If I'm Breathing,\n*I'm Traveling.*"
         },
         {
