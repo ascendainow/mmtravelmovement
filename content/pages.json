@@ -1,0 +1,338 @@
+{
+  "sections": [
+    {
+      "page": "Home page",
+      "fields": [
+        {
+          "key": "home.hero.eyebrow",
+          "label": "Small heading above headline",
+          "type": "text",
+          "value": "*Experience the World*"
+        },
+        {
+          "key": "home.hero.headline",
+          "label": "Main headline",
+          "type": "text",
+          "value": "One Destination\nat a Time"
+        },
+        {
+          "key": "home.hero.sub",
+          "label": "Text under headline",
+          "type": "longtext",
+          "value": "Personalized travel experiences, group adventures, cruises,\ndestination celebrations, and unforgettable journeys\ndesigned around you."
+        },
+        {
+          "key": "home.hero.quote",
+          "label": "Quote next to photo",
+          "type": "longtext",
+          "value": "\"Travel is more\nthan just a trip,\nit's a lifestyle.\""
+        },
+        {
+          "key": "home.meet.heading",
+          "label": "Meet Melody heading",
+          "type": "text",
+          "value": "Travel Is More Than a Trip.\nIt's a Lifetime of *Memories.*"
+        },
+        {
+          "key": "home.meet.text",
+          "label": "Meet Melody paragraph",
+          "type": "longtext",
+          "value": "I'm Melody Michaux, your dedicated travel advisor and partner in creating unforgettable experiences. From romantic getaways to group adventures, I handle every detail so you can focus on what matters most—making memories."
+        }
+      ]
+    },
+    {
+      "page": "About Melody",
+      "fields": [
+        {
+          "key": "about.hero.eyebrow",
+          "label": "Small heading above title",
+          "type": "text",
+          "value": "Your Travel Advisor"
+        },
+        {
+          "key": "about.hero.title",
+          "label": "Page title",
+          "type": "text",
+          "value": "Meet Melody Michaux"
+        },
+        {
+          "key": "about.hero.intro",
+          "label": "Intro sentence",
+          "type": "longtext",
+          "value": "Award-winning travel advisor, Jus Adventures Ambassador, and your personal partner in creating unforgettable journeys."
+        },
+        {
+          "key": "about.story.heading",
+          "label": "Her Story heading",
+          "type": "text",
+          "value": "If I'm Breathing,\n*I'm Traveling.*"
+        },
+        {
+          "key": "about.story.p1",
+          "label": "Her Story paragraph 1",
+          "type": "longtext",
+          "value": "For Melody, travel isn't simply a profession — it's a passion. Having explored six continents and more than thirty states, she understands that every destination has the power to transform lives, strengthen relationships, and create unforgettable memories."
+        },
+        {
+          "key": "about.story.p2",
+          "label": "Her Story paragraph 2",
+          "type": "longtext",
+          "value": "As an award-winning travel advisor and Ambassador with Jus Adventures, Melody specializes in designing personalized travel experiences that remove stress and maximize enjoyment."
+        },
+        {
+          "key": "about.story.p3",
+          "label": "Her Story paragraph 3",
+          "type": "longtext",
+          "value": "From destination weddings and luxury vacations to group travel and cruises, every itinerary is created with care, expertise, and attention to detail."
+        }
+      ]
+    },
+    {
+      "page": "Services",
+      "fields": [
+        {
+          "key": "services.hero.eyebrow",
+          "label": "Small heading above title",
+          "type": "text",
+          "value": "What We Offer"
+        },
+        {
+          "key": "services.hero.title",
+          "label": "Page title",
+          "type": "text",
+          "value": "Personalized Travel Experiences"
+        },
+        {
+          "key": "services.hero.intro",
+          "label": "Intro sentence",
+          "type": "longtext",
+          "value": "Every journey crafted with care, expertise, and attention to the details that matter most to you."
+        }
+      ]
+    },
+    {
+      "page": "Upcoming Trips",
+      "fields": [
+        {
+          "key": "trips.hero.eyebrow",
+          "label": "Small heading above title",
+          "type": "text",
+          "value": "Don't Miss Out"
+        },
+        {
+          "key": "trips.hero.title",
+          "label": "Page title",
+          "type": "text",
+          "value": "Upcoming Adventures"
+        },
+        {
+          "key": "trips.hero.intro",
+          "label": "Intro sentence",
+          "type": "longtext",
+          "value": "Join Melody on a hosted group experience and make memories with fellow travelers from around the world."
+        },
+        {
+          "key": "trips.intro",
+          "label": "Sentence above the trips",
+          "type": "longtext",
+          "value": "Secure your spot today — availability is limited and trips fill quickly."
+        }
+      ]
+    },
+    {
+      "page": "News & Announcements",
+      "fields": [
+        {
+          "key": "news.hero.eyebrow",
+          "label": "Small heading above title",
+          "type": "text",
+          "value": "Stay in the Know"
+        },
+        {
+          "key": "news.hero.title",
+          "label": "Page title",
+          "type": "text",
+          "value": "News & Announcements"
+        },
+        {
+          "key": "news.hero.intro",
+          "label": "Intro sentence",
+          "type": "longtext",
+          "value": "Trip updates, new group adventures, and travel tips from Melody."
+        }
+      ]
+    },
+    {
+      "page": "Gallery",
+      "fields": [
+        {
+          "key": "gallery.hero.eyebrow",
+          "label": "Small heading above title",
+          "type": "text",
+          "value": "Moments & Memories"
+        },
+        {
+          "key": "gallery.hero.title",
+          "label": "Page title",
+          "type": "text",
+          "value": "Travel Gallery"
+        },
+        {
+          "key": "gallery.hero.intro",
+          "label": "Intro sentence",
+          "type": "longtext",
+          "value": "A glimpse into the unforgettable journeys, celebrations, and adventures Melody has curated for her travelers."
+        }
+      ]
+    },
+    {
+      "page": "Testimonials",
+      "fields": [
+        {
+          "key": "testimonials.hero.eyebrow",
+          "label": "Small heading above title",
+          "type": "text",
+          "value": "Client Love"
+        },
+        {
+          "key": "testimonials.hero.title",
+          "label": "Page title",
+          "type": "text",
+          "value": "Stories of Unforgettable Journeys"
+        },
+        {
+          "key": "testimonials.hero.intro",
+          "label": "Intro sentence",
+          "type": "longtext",
+          "value": "Real stories from real travelers who trusted Melody with their dream trips."
+        }
+      ]
+    },
+    {
+      "page": "Contact",
+      "fields": [
+        {
+          "key": "contact.hero.eyebrow",
+          "label": "Small heading above title",
+          "type": "text",
+          "value": "Get In Touch"
+        },
+        {
+          "key": "contact.hero.title",
+          "label": "Page title",
+          "type": "text",
+          "value": "Let's Start Planning"
+        },
+        {
+          "key": "contact.hero.intro",
+          "label": "Intro sentence",
+          "type": "longtext",
+          "value": "Fill out the form below and Melody will be in touch within 24 hours to discuss your dream trip."
+        }
+      ]
+    },
+    {
+      "page": "Payments",
+      "fields": [
+        {
+          "key": "payments.hero.eyebrow",
+          "label": "Small heading above title",
+          "type": "text",
+          "value": "Secure Payments"
+        },
+        {
+          "key": "payments.hero.title",
+          "label": "Page title",
+          "type": "text",
+          "value": "Payment Center"
+        },
+        {
+          "key": "payments.hero.intro",
+          "label": "Intro sentence",
+          "type": "longtext",
+          "value": "Securely pay your travel deposit, installment, or final balance — all in one place."
+        }
+      ]
+    },
+    {
+      "page": "Cruises",
+      "fields": [
+        {
+          "key": "cruises.hero.title",
+          "label": "Page title",
+          "type": "text",
+          "value": "Cruise Experiences"
+        }
+      ]
+    },
+    {
+      "page": "Group Travel",
+      "fields": [
+        {
+          "key": "group-travel.hero.title",
+          "label": "Page title",
+          "type": "text",
+          "value": "Group Travel Experiences"
+        }
+      ]
+    },
+    {
+      "page": "Resources",
+      "fields": [
+        {
+          "key": "resources.hero.title",
+          "label": "Page title",
+          "type": "text",
+          "value": "Travel Resources"
+        }
+      ]
+    },
+    {
+      "page": "Privacy Policy",
+      "fields": [
+        {
+          "key": "privacy-policy.hero.eyebrow",
+          "label": "Small heading above title",
+          "type": "text",
+          "value": "Legal"
+        },
+        {
+          "key": "privacy-policy.hero.title",
+          "label": "Page title",
+          "type": "text",
+          "value": "Privacy Policy"
+        },
+        {
+          "key": "privacy-policy.hero.intro",
+          "label": "Intro sentence",
+          "type": "longtext",
+          "value": "Effective Date: July 22, 2026"
+        }
+      ]
+    },
+    {
+      "page": "Terms of Service",
+      "fields": [
+        {
+          "key": "terms-of-service.hero.eyebrow",
+          "label": "Small heading above title",
+          "type": "text",
+          "value": "Legal"
+        },
+        {
+          "key": "terms-of-service.hero.title",
+          "label": "Page title",
+          "type": "text",
+          "value": "Terms of Service"
+        },
+        {
+          "key": "terms-of-service.hero.intro",
+          "label": "Intro sentence",
+          "type": "longtext",
+          "value": "Effective Date: July 22, 2026"
+        }
+      ]
+    }
+  ]
+}

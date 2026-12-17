@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Latest news, trip announcements, and travel updates from Melody Michaux and MM Travel Movement.">
+  <title>News &amp; Announcements - MM Travel Movement</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/inner-pages.css?v=20261217">
+  <link rel="stylesheet" href="css/cookie-consent.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a class="nav-logo" href="/"><span class="logo-badge"><span class="logo-mm">MM</span><span class="logo-tm">TM</span></span><div class="logo-text-block"><span class="logo-title">Michaux Melodic Travel Movement</span><span class="logo-tagline">Harmoniously Booking Lifetime Memories</span></div></a>
+      <button type="button" class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="/">Home</a></li>
+        <li><a class="nav-link" href="/about">About Melody</a></li>
+        <li><a class="nav-link" href="/services">Services</a></li>
+        <li><a class="nav-link" href="/trips">Upcoming Trips</a></li>
+        <li><a class="nav-link" href="/gallery">Gallery</a></li>
+<li><a class="nav-link" href="/contact">Contact</a></li>
+        <li><a class="nav-cta" href="/contact"><i class="fas fa-calendar-alt"></i> Book a Consultation</a></li>
+      </ul>
+    </div>
+  </nav>
+  <section class="page-hero">
+    <div class="container">
+      <span class="hero-eyebrow"><!--cms:news.hero.eyebrow-->Stay in the Know<!--/cms:news.hero.eyebrow--></span>
+      <h1><!--cms:news.hero.title-->News &amp; Announcements<!--/cms:news.hero.title--></h1>
+      <p class="hero-sub"><!--cms:news.hero.intro-->Trip updates, new group adventures, and travel tips from Melody.<!--/cms:news.hero.intro--></p>
+    </div>
+  </section>
+  <section class="section-block bg-off-white">
+    <div class="container">
+<!--cms:news-page--><!--/cms:news-page-->
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><span class="footer-logo"><span class="logo-mm">MM</span><span class="logo-tm">TM</span></span><p class="footer-tagline">Harmoniously Booking<br>Lifetime Memories</p><p class="footer-affil">Proud Jus Adventures Ambassador</p><div class="footer-social"><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a></div></div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="/">Home</a></li><li><a href="/about">About Melody</a></li><li><a href="/services">Travel Services</a></li><li><a href="/trips">Upcoming Trips</a></li><li><a href="/gallery">Gallery</a></li></ul></div>
+      <div class="footer-col"><h4>More</h4><ul><li><a href="/contact">Contact</a></li><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms-of-service">Terms of Service</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><p class="fc-contact-line"><i class="fas fa-phone" style="color:#C9A84C;margin-top:3px;"></i> <a href="tel:4702468349">470-246-8349</a></p><p class="fc-contact-line"><i class="fas fa-envelope" style="color:#C9A84C;margin-top:3px;"></i> <a href="mailto:info@mmtravelmovement.com">info@mmtravelmovement.com</a></p><a href="/contact" class="footer-cta">Book a Consultation</a></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 MM Travel Movement. All rights reserved. | Melody Michaux, Independent Travel Advisor | Jus Adventures Ambassador</p><p class="footer-credit">Website Designed by <a href="https://www.ascendainow.com" target="_blank" rel="noopener">Ascend AI NOW, LLC</a></p></div>
+  </footer>
+  <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></a>
+  <script>
+    const hamburger=document.getElementById('hamburger');const navMenu=document.getElementById('nav-menu');hamburger.addEventListener('click',()=>navMenu.classList.toggle('open'));const navbar=document.getElementById('navbar');window.addEventListener('scroll',()=>{navbar.classList.toggle('scrolled',window.scrollY>10);document.getElementById('backToTop').classList.toggle('visible',window.scrollY>300);});
+    // Live countdown
+    document.querySelectorAll('.cd-number[data-target]').forEach(el=>{
+      const target=new Date(el.getAttribute('data-target'));
+      const now=new Date();
+      const days=Math.max(0,Math.ceil((target-now)/(1000*60*60*24)));
+      el.textContent=days;
+    });
+  </script>
+  <script src="js/cookie-consent.js"></script>
+  <script src="/js/designer-card.js" defer></script>
+</body>
+</html>

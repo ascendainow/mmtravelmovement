@@ -1,0 +1,98 @@
+[
+  {
+    "quote": "Melody made our anniversary cruise absolutely perfect. Every detail was thoughtfully planned from cabin selection to shore excursions. We will never book travel any other way!",
+    "name": "Sarah & Michael T.",
+    "trip": "Caribbean Cruise",
+    "stars": 5,
+    "showOnPage": true,
+    "showOnHome": false
+  },
+  {
+    "quote": "Our girls trip to Jamaica was everything we dreamed of and more. Melody handled absolutely everything flawlessly. We are already planning our next trip with her!",
+    "name": "The Fab Five",
+    "trip": "Jamaica 2025",
+    "stars": 5,
+    "showOnPage": true,
+    "showOnHome": false
+  },
+  {
+    "quote": "From the moment we booked to the moment we returned home, Melody was there every step of the way. Truly a five-star experience in every sense of the word.",
+    "name": "James D.",
+    "trip": "Maldives Luxury Retreat",
+    "stars": 5,
+    "showOnPage": true,
+    "showOnHome": false
+  },
+  {
+    "quote": "Planning a destination wedding felt overwhelming until we found Melody. She coordinated travel for 45 guests flawlessly. Our wedding was absolute perfection!",
+    "name": "Tanya & Marcus R.",
+    "trip": "Destination Wedding",
+    "stars": 5,
+    "showOnPage": true,
+    "showOnHome": false
+  },
+  {
+    "quote": "Melody planned our church group trip to Israel for 28 people. Everything ran perfectly — flights, hotels, tours. She went above and beyond for our group.",
+    "name": "Pastor Williams",
+    "trip": "Church Group Trip 2025",
+    "stars": 5,
+    "showOnPage": true,
+    "showOnHome": false
+  },
+  {
+    "quote": "First time cruising and Melody made it so easy! She explained everything, got us the best cabin, and even arranged a surprise anniversary dinner on board. Incredible!",
+    "name": "Denise K.",
+    "trip": "Norwegian Cruise",
+    "stars": 5,
+    "showOnPage": true,
+    "showOnHome": false
+  },
+  {
+    "quote": "Melody secured upgrades we never would have gotten on our own. The private villa experience she arranged exceeded our expectations by a mile.",
+    "name": "Raymond P.",
+    "trip": "Tuscany Luxury Trip",
+    "stars": 5,
+    "showOnPage": true,
+    "showOnHome": false
+  },
+  {
+    "quote": "Our family reunion in Cancún for 35 people was absolutely seamless. Melody is truly a professional who genuinely cares about her clients.",
+    "name": "The Johnson Family Reunion",
+    "trip": "Cancún 2025",
+    "stars": 5,
+    "showOnPage": true,
+    "showOnHome": false
+  },
+  {
+    "quote": "Melody made our birthday trip to Dubai legendary! Fifteen of us had the time of our lives. The desert safari, the Burj Khalifa — everything was perfect.",
+    "name": "Birthday Squad",
+    "trip": "Dubai 2025",
+    "stars": 5,
+    "showOnPage": true,
+    "showOnHome": false
+  },
+  {
+    "quote": "Melody transformed our anniversary trip to Greece into the most magical experience of our lives. Every detail was perfect!",
+    "name": "Sarah & Marcus T.",
+    "trip": "",
+    "stars": 5,
+    "showOnPage": false,
+    "showOnHome": true
+  },
+  {
+    "quote": "Our group of 20 to Jamaica was flawlessly coordinated. Melody handled everything — all we had to do was show up and enjoy!",
+    "name": "The Johnson Family Reunion",
+    "trip": "",
+    "stars": 5,
+    "showOnPage": false,
+    "showOnHome": true
+  },
+  {
+    "quote": "I've used many travel agents but Melody is on another level. She knows the industry, the best deals, and truly cares about her clients.",
+    "name": "Patricia W.",
+    "trip": "",
+    "stars": 5,
+    "showOnPage": false,
+    "showOnHome": true
+  }
+]

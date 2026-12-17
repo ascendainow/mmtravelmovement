@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "site": {
+    "name": "MM Travel Movement",
+    "owner": "Melody Michaux",
+    "url": "https://mmtravelmovement.com"
+  },
+  "uploadsDir": "images/uploads",
+  "settings": {
+    "file": "content/site.json",
+    "label": "Contact & Social Links",
+    "description": "Updates your phone number, email, and social media links on every page.",
+    "fields": [
+      { "name": "phone", "label": "Phone number", "type": "text", "required": true, "placeholder": "470-246-8349" },
+      { "name": "email", "label": "Email address", "type": "email", "required": true },
+      { "name": "facebook", "label": "Facebook page link", "type": "url", "placeholder": "https://facebook.com/..." },
+      { "name": "instagram", "label": "Instagram link", "type": "url", "placeholder": "https://instagram.com/..." },
+      { "name": "youtube", "label": "YouTube channel link", "type": "url", "placeholder": "https://youtube.com/..." }
+    ]
+  },
+  "collections": [
+    {
+      "name": "trips",
+      "label": "Trips",
+      "singular": "Trip",
+      "icon": "plane",
+      "file": "content/trips.json",
+      "description": "Group trips on your Upcoming Trips page. Trips are grouped by year, in the order shown here.",
+      "titleField": "title",
+      "subtitleFields": ["dates", "year"],
+      "imageField": "image",
+      "viewUrl": "/trips#{id}",
+      "fields": [
+        { "name": "title", "label": "Trip name", "type": "text", "required": true, "placeholder": "Caribbean Cruise – Radiance of the Seas" },
+        { "name": "id", "label": "Link name", "type": "slug", "from": "title", "help": "Short web-address name for this trip. Filled in for you." },
+        { "name": "year", "label": "Show under year", "type": "text", "required": true, "placeholder": "2027", "width": "half" },
+        { "name": "badge", "label": "Label on photo", "type": "text", "placeholder": "GROUP CRUISE", "width": "half", "help": "For example GROUP CRUISE, FAM TRIP, WAITLIST ONLY." },
+        { "name": "image", "label": "Trip photo", "type": "image", "required": true },
+        { "name": "description", "label": "Description", "type": "longtext" },
+        { "name": "dates", "label": "Travel dates", "type": "text", "placeholder": "February 27–March 6, 2027", "width": "half" },
+        { "name": "departure", "label": "Departure date (for the countdown)", "type": "date", "width": "half" },
+        { "name": "leader", "label": "Group leader", "type": "text", "placeholder": "Melody", "width": "half" },
+        { "name": "price", "label": "Price", "type": "text", "placeholder": "Starting at **$859 per person** (Inside cabin)", "width": "half" },
+        { "name": "deposit", "label": "Deposit", "type": "text", "placeholder": "**$250 per person** (non-refundable)", "width": "half" },
+        { "name": "finalPayment", "label": "Final payment due", "type": "text", "placeholder": "**October 1, 2026**", "width": "half" },
+        { "name": "alert", "label": "Alert line (red)", "type": "text", "placeholder": "**SOLD OUT – Waitlist Only**", "help": "Leave blank unless the trip is sold out or almost full." },
+        { "name": "includes", "label": "Includes", "type": "longtext" },
+        { "name": "excludes", "label": "Excludes", "type": "longtext" },
+        { "name": "buttonLabel", "label": "Button text", "type": "text", "default": "Book My Spot", "width": "half" },
+        { "name": "buttonLink", "label": "Button goes to", "type": "text", "default": "/contact", "width": "half", "help": "Usually /contact, or a booking link." },
+        { "name": "home", "label": "Feature on home page", "type": "group", "fields": [
+          { "name": "show", "label": "Show this trip on the home page", "type": "boolean" },
+          { "name": "title", "label": "Short name", "type": "text", "width": "half" },
+          { "name": "badge", "label": "Label", "type": "text", "width": "half" },
+          { "name": "summary", "label": "One-line summary", "type": "text" },
+          { "name": "when", "label": "When", "type": "text", "placeholder": "July 2027", "width": "half" },
+          { "name": "spots", "label": "Availability", "type": "text", "default": "Limited Spots", "width": "half" },
+          { "name": "order", "label": "Position on home page", "type": "number", "width": "half" },
+          { "name": "image", "label": "Home page photo (optional)", "type": "image" }
+        ] }
+      ]
+    },
+    {
+      "name": "testimonials",
+      "label": "Testimonials",
+      "singular": "Testimonial",
+      "icon": "quote",
+      "file": "content/testimonials.json",
+      "description": "Client reviews on your Testimonials page and home page.",
+      "titleField": "name",
+      "subtitleFields": ["trip"],
+      "viewUrl": "/testimonials",
+      "fields": [
+        { "name": "quote", "label": "What they said", "type": "longtext", "required": true, "help": "Do not add quotation marks. The site adds them." },
+        { "name": "name", "label": "Name", "type": "text", "required": true, "width": "half" },
+        { "name": "trip", "label": "Trip", "type": "text", "placeholder": "Jamaica 2025", "width": "half" },
+        { "name": "stars", "label": "Stars", "type": "select", "options": [5, 4, 3], "default": 5, "width": "half" },
+        { "name": "showOnPage", "label": "Show on Testimonials page", "type": "boolean", "default": true },
+        { "name": "showOnHome", "label": "Show on home page", "type": "boolean", "default": false }
+      ]
+    },
+    {
+      "name": "announcements",
+      "label": "Announcements",
+      "singular": "Announcement",
+      "icon": "megaphone",
+      "file": "content/announcements.json",
+      "description": "News posts. The 3 newest show on your home page; all show on the News page.",
+      "titleField": "title",
+      "subtitleFields": ["date"],
+      "imageField": "image",
+      "newItemsFirst": true,
+      "viewUrl": "/news#{id}",
+      "fields": [
+        { "name": "title", "label": "Headline", "type": "text", "required": true },
+        { "name": "id", "label": "Link name", "type": "slug", "from": "title" },
+        { "name": "date", "label": "Post date", "type": "date", "required": true, "default": "today", "width": "half", "help": "Posts with a future date stay hidden until that day." },
+        { "name": "expires", "label": "Remove after (optional)", "type": "date", "width": "half" },
+        { "name": "image", "label": "Photo (optional)", "type": "image" },
+        { "name": "body", "label": "Message", "type": "longtext", "required": true, "help": "Leave a blank line between paragraphs." },
+        { "name": "buttonLabel", "label": "Button text (optional)", "type": "text", "width": "half" },
+        { "name": "buttonLink", "label": "Button goes to", "type": "text", "width": "half" },
+        { "name": "showOnHome", "label": "Show on home page", "type": "boolean", "default": true }
+      ]
+    }
+  ],
+  "pages": {
+    "file": "content/pages.json",
+    "label": "Page Text",
+    "description": "Headlines and paragraphs on each page."
+  },
+  "gallery": {
+    "label": "Photo Gallery",
+    "dir": "images/gallery",
+    "metaFile": "images/gallery/gallery-meta.json",
+    "viewUrl": "/gallery",
+    "categories": [
+      { "slug": "cruises", "label": "Cruises" },
+      { "slug": "luxury-escapes", "label": "Luxury Escapes" },
+      { "slug": "group-travel", "label": "Group Travel" },
+      { "slug": "weddings", "label": "Weddings" },
+      { "slug": "adventure", "label": "Adventure" }
+    ]
+  }
+}

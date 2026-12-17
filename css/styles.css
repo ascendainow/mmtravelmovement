@@ -222,3 +222,13 @@ a[href^="/payments"]{display:none !important;}
 /* ===== END HIDDEN Payments ===== */
 /* ===== Brightened hero to reveal waters + ships (was opacity .18) ===== */
 .hero-bg{opacity:.7 !important;}
+/* Latest News strip on the home page (client-editable via Ascend Client Portal) */
+.news-home{background:var(--off-white);padding:2.5rem 1.5rem}
+.news-home-inner{max-width:1100px;margin:0 auto}
+.news-home-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1rem}
+.news-home-item{display:flex;flex-direction:column;gap:.35rem;background:var(--white);border-left:4px solid var(--gold);border-radius:8px;padding:1.1rem 1.25rem;text-decoration:none;color:var(--navy);box-shadow:0 2px 12px rgba(0,0,0,.06);transition:transform var(--transition),box-shadow var(--transition)}
+.news-home-item:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.news-home-item strong{font-family:var(--font-serif);font-size:1.1rem;line-height:1.35}
+.news-home-item .news-date{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dark);font-weight:700}
+.news-home-item .news-more{font-size:.8rem;color:var(--gold-dark);font-weight:700;margin-top:auto}
+@media(prefers-reduced-motion:reduce){.news-home-item{transition:none}}
