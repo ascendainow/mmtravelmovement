@@ -50,7 +50,7 @@
   {
     "quote": "Melody secured upgrades we never would have gotten on our own. The private villa experience she arranged exceeded our expectations by a mile.",
     "name": "Raymond P.",
-    "trip": "Tuscany Luxury Trip",
+    "trip": "Tuscany Luxury Trip (portal test)",
     "stars": 5,
     "showOnPage": true,
     "showOnHome": false
@@ -74,7 +74,6 @@
   {
     "quote": "Melody transformed our anniversary trip to Greece into the most magical experience of our lives. Every detail was perfect!",
     "name": "Sarah & Marcus T.",
-    "trip": "",
     "stars": 5,
     "showOnPage": false,
     "showOnHome": true
@@ -82,7 +81,6 @@
   {
     "quote": "Our group of 20 to Jamaica was flawlessly coordinated. Melody handled everything — all we had to do was show up and enjoy!",
     "name": "The Johnson Family Reunion",
-    "trip": "",
     "stars": 5,
     "showOnPage": false,
     "showOnHome": true
@@ -90,7 +88,6 @@
   {
     "quote": "I've used many travel agents but Melody is on another level. She knows the industry, the best deals, and truly cares about her clients.",
     "name": "Patricia W.",
-    "trip": "",
     "stars": 5,
     "showOnPage": false,
     "showOnHome": true
